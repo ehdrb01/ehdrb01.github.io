@@ -19,8 +19,11 @@
         <figcaption>Daybreak</figcaption>
       </figure>
       <figure>
-        <canvas class="afterglow" width="640" height="400" data-shader="./shaders/afterglow.wgsl" aria-label="Bands of violet and rose light over a dark sky"></canvas>
-        <figcaption>Afterglow</figcaption>
+        <canvas class="afterglow" width="640" height="400" data-shader="./shaders/afterglow.wgsl" data-motion-control="afterglow-motion" aria-label="Bands of violet and rose light over a dark sky"></canvas>
+        <figcaption>
+          Afterglow
+          <button id="afterglow-motion" type="button" hidden></button>
+        </figcaption>
       </figure>
     </section>
     <p id="status" role="status" hidden></p>
