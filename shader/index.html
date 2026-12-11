@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Light Studies</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./gallery.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Light Studies</h1>
+      <p>Two sketches of color and light, rendered in the browser.</p>
+    </header>
+    <section class="gallery" aria-label="Light studies gallery">
+      <figure>
+        <canvas class="daybreak" width="640" height="400" data-shader="./shaders/daybreak.wgsl" aria-label="A sun rising over blue hills"></canvas>
+        <figcaption>Daybreak</figcaption>
+      </figure>
+      <figure>
+        <canvas class="afterglow" width="640" height="400" data-shader="./shaders/afterglow.wgsl" aria-label="Bands of violet and rose light over a dark sky"></canvas>
+        <figcaption>Afterglow</figcaption>
+      </figure>
+    </section>
+    <p id="status" role="status" hidden></p>
+  </main>
+</body>
+</html>

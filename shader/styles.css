@@ -1,0 +1,48 @@
+:root {
+  color-scheme: light;
+  color: #202622;
+  background: #f5f3ed;
+  font-family: system-ui, sans-serif;
+}
+
+body { margin: 0; }
+
+main {
+  max-width: 68rem;
+  margin-inline: auto;
+  padding: clamp(2rem, 7vw, 6rem) clamp(1rem, 5vw, 4rem);
+}
+
+h1 {
+  margin: 0;
+  font: 400 clamp(3rem, 8vw, 6rem)/1 Georgia, serif;
+  letter-spacing: -0.045em;
+}
+
+header p { color: #535952; }
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: 2rem;
+  margin-block-start: 2.5rem;
+}
+
+figure { margin: 0; }
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
+
+.daybreak { background: #d68d74; }
+.afterglow { background: #352844; }
+
+figcaption {
+  margin-block-start: 0.75rem;
+  font-size: 1.1rem;
+}
+
+#status { color: #535952; }
